@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>note下書き状況</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2330;--sub:#667085;--line:#e3e6ec;--paid:#c2410c;--free:#0f766e}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b1f29;--text:#e8ebf2;--sub:#98a2b3;--line:#2c3240;--paid:#fb923c;--free:#2dd4bf}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,"Hiragino Sans","Yu Gothic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:20px;margin:0 0 4px}
+h2{font-size:16px;margin:28px 0 10px}
+.sub{color:var(--sub);font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card .label{font-size:13px;color:var(--sub)}
+.card .num{font-size:34px;font-weight:700;line-height:1.2}
+.card .note{font-size:12px;color:var(--sub);margin-top:2px}
+.paid .num{color:var(--paid)}.free .num{color:var(--free)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;color:var(--sub);font-weight:600}
+tr:last-child td{border-bottom:0}
+.bar{display:inline-block;height:8px;border-radius:4px;vertical-align:middle;margin-right:6px}
+ul{margin:0;padding-left:20px}
+li{margin:4px 0}
+@media(max-width:420px){.card .num{font-size:28px}}
+</style>
+</head>
+<body>
+<main>
+<h1>note下書き状況</h1>
+<div class="sub" id="asof">読み込み中…</div>
+
+<div class="grid" id="cards"></div>
+
+<h2>毎日の自動生成ルール</h2>
+<div class="card"><ul id="rules"></ul></div>
+
+<h2>直近14日の下書き作成数</h2>
+<div class="sub" style="margin-bottom:8px">ファイル名の日付ごと。「残り」は現在まだ公開前の本数。</div>
+<table id="days"></table>
+
+<p class="sub" style="margin-top:24px">件数のみ公開しています。記事の中身・タイトルは載せていません。</p>
+</main>
+<script>
+fetch('data/status.json?'+Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById('asof').textContent='更新: '+d.asof;
+  const t=d.total, f=d.rules.free, p=d.rules.paid;
+  const card=(cls,label,n,note)=>`<div class="card ${cls}"><div class="label">${label}</div><div class="num">${n}<span style="font-size:14px"> 本</span></div><div class="note">${note}</div></div>`;
+  const days=(n,perDay)=>Math.round(n/perDay);
+  document.getElementById('cards').innerHTML=
+    card('paid','有料 公開前の残り',t.paid.pending,'公開済み '+t.paid.posted+' 本')+
+    card('free','無料 公開前の残り',t.free.pending,'公開済み '+t.free.posted+' 本 / 約'+days(t.free.pending,f.autoPublishPerDay)+'日分（1日'+f.autoPublishPerDay+'本公開）');
+  document.getElementById('rules').innerHTML=
+    `<li>有料: 1回最大${p.perRun}本 × 1日${p.runs}回（${p.times}）＝ 最大${p.perRun*p.runs}本/日。福祉ネタ優先、足りない回は1〜2本</li>`+
+    `<li>無料: 1回最大${f.perRun}本 × 1日${f.runs}回（${f.times}）＝ 最大${f.perRun*f.runs}本/日</li>`+
+    `<li>無料の自動公開: 30分おき起動、1日${f.autoPublishPerDay}本・2時間間隔（PC稼働中のみ）</li>`+
+    `<li>有料は自動公開なし。note上で手動公開</li>`;
+  const rows=d.days.slice(-14).reverse();
+  const max=Math.max(1,...rows.flatMap(r=>[r.paid.pending+r.paid.posted,r.free.pending+r.free.posted]));
+  const cell=(v,c)=>{const n=v.pending+v.posted;return `<span class="bar" style="width:${Math.round(n/max*48)}px;background:var(${c})"></span>${n}`};
+  document.getElementById('days').innerHTML=
+    '<tr><th>日付</th><th>有料 作成</th><th>有料 残り</th><th>無料 作成</th><th>無料 残り</th></tr>'+
+    rows.map(r=>`<tr><td>${r.date.slice(5)}</td><td>${cell(r.paid,'--paid')}</td><td>${r.paid.pending}</td><td>${cell(r.free,'--free')}</td><td>${r.free.pending}</td></tr>`).join('');
+}).catch(e=>{document.getElementById('asof').textContent='データを読み込めませんでした'});
+</script>
+</body>
+</html>
