@@ -1,0 +1,1436 @@
+{
+ "asof": "2026-12-14 14:43",
+ "total": {
+  "paid": {
+   "pending": 302,
+   "posted": 998
+  },
+  "free": {
+   "pending": 504,
+   "posted": 565
+  }
+ },
+ "days": [
+  {
+   "date": "2026-08-09",
+   "paid": {
+    "pending": 0,
+    "posted": 0
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-10",
+   "paid": {
+    "pending": 0,
+    "posted": 0
+   },
+   "free": {
+    "pending": 0,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-08-11",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-12",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-13",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-14",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-15",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-16",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-17",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-18",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 8
+   }
+  },
+  {
+   "date": "2026-08-19",
+   "paid": {
+    "pending": 0,
+    "posted": 2
+   },
+   "free": {
+    "pending": 3,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-20",
+   "paid": {
+    "pending": 0,
+    "posted": 8
+   },
+   "free": {
+    "pending": 3,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-21",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-22",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-23",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-24",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-25",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-26",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-27",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-28",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-30",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-08-31",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-01",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-09-02",
+   "paid": {
+    "pending": 0,
+    "posted": 8
+   },
+   "free": {
+    "pending": 0,
+    "posted": 12
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-04",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-09-06",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-07",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-09-08",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 12
+   }
+  },
+  {
+   "date": "2026-09-09",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-10",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-09-11",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 12
+   }
+  },
+  {
+   "date": "2026-09-12",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-13",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-15",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-16",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-17",
+   "paid": {
+    "pending": 0,
+    "posted": 6
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-09-18",
+   "paid": {
+    "pending": 0,
+    "posted": 7
+   },
+   "free": {
+    "pending": 0,
+    "posted": 12
+   }
+  },
+  {
+   "date": "2026-09-19",
+   "paid": {
+    "pending": 0,
+    "posted": 4
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-20",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 0,
+    "posted": 12
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "paid": {
+    "pending": 0,
+    "posted": 16
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-22",
+   "paid": {
+    "pending": 0,
+    "posted": 9
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-23",
+   "paid": {
+    "pending": 0,
+    "posted": 16
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-09-24",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-25",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-26",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-09-27",
+   "paid": {
+    "pending": 0,
+    "posted": 21
+   },
+   "free": {
+    "pending": 0,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-09-28",
+   "paid": {
+    "pending": 0,
+    "posted": 10
+   },
+   "free": {
+    "pending": 0,
+    "posted": 4
+   }
+  },
+  {
+   "date": "2026-09-29",
+   "paid": {
+    "pending": 0,
+    "posted": 16
+   },
+   "free": {
+    "pending": 0,
+    "posted": 4
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "paid": {
+    "pending": 0,
+    "posted": 20
+   },
+   "free": {
+    "pending": 0,
+    "posted": 8
+   }
+  },
+  {
+   "date": "2026-10-01",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-10-02",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-10-03",
+   "paid": {
+    "pending": 0,
+    "posted": 21
+   },
+   "free": {
+    "pending": 0,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-10-04",
+   "paid": {
+    "pending": 0,
+    "posted": 5
+   },
+   "free": {
+    "pending": 0,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-10-05",
+   "paid": {
+    "pending": 0,
+    "posted": 1
+   },
+   "free": {
+    "pending": 0,
+    "posted": 15
+   }
+  },
+  {
+   "date": "2026-10-06",
+   "paid": {
+    "pending": 0,
+    "posted": 10
+   },
+   "free": {
+    "pending": 0,
+    "posted": 8
+   }
+  },
+  {
+   "date": "2026-10-07",
+   "paid": {
+    "pending": 0,
+    "posted": 21
+   },
+   "free": {
+    "pending": 0,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-10-08",
+   "paid": {
+    "pending": 0,
+    "posted": 24
+   },
+   "free": {
+    "pending": 0,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-09",
+   "paid": {
+    "pending": 0,
+    "posted": 13
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-11",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 10,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 10,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 10,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "paid": {
+    "pending": 0,
+    "posted": 16
+   },
+   "free": {
+    "pending": 0,
+    "posted": 5
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "paid": {
+    "pending": 0,
+    "posted": 13
+   },
+   "free": {
+    "pending": 7,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-18",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 10,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "paid": {
+    "pending": 0,
+    "posted": 13
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "paid": {
+    "pending": 0,
+    "posted": 8
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "paid": {
+    "pending": 0,
+    "posted": 22
+   },
+   "free": {
+    "pending": 10,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-25",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 12,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "paid": {
+    "pending": 1,
+    "posted": 12
+   },
+   "free": {
+    "pending": 11,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "paid": {
+    "pending": 0,
+    "posted": 12
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "paid": {
+    "pending": 1,
+    "posted": 8
+   },
+   "free": {
+    "pending": 9,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "paid": {
+    "pending": 10,
+    "posted": 0
+   },
+   "free": {
+    "pending": 11,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "paid": {
+    "pending": 8,
+    "posted": 1
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "paid": {
+    "pending": 6,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "paid": {
+    "pending": 6,
+    "posted": 3
+   },
+   "free": {
+    "pending": 3,
+    "posted": 4
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "paid": {
+    "pending": 7,
+    "posted": 0
+   },
+   "free": {
+    "pending": 10,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "paid": {
+    "pending": 8,
+    "posted": 0
+   },
+   "free": {
+    "pending": 5,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "paid": {
+    "pending": 8,
+    "posted": 1
+   },
+   "free": {
+    "pending": 6,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "paid": {
+    "pending": 4,
+    "posted": 1
+   },
+   "free": {
+    "pending": 5,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "paid": {
+    "pending": 5,
+    "posted": 0
+   },
+   "free": {
+    "pending": 7,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "paid": {
+    "pending": 3,
+    "posted": 0
+   },
+   "free": {
+    "pending": 3,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "paid": {
+    "pending": 3,
+    "posted": 1
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "paid": {
+    "pending": 4,
+    "posted": 0
+   },
+   "free": {
+    "pending": 5,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "paid": {
+    "pending": 9,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "paid": {
+    "pending": 8,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "paid": {
+    "pending": 9,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "paid": {
+    "pending": 8,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "paid": {
+    "pending": 4,
+    "posted": 0
+   },
+   "free": {
+    "pending": 11,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "paid": {
+    "pending": 4,
+    "posted": 0
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "paid": {
+    "pending": 6,
+    "posted": 2
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "paid": {
+    "pending": 7,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "paid": {
+    "pending": 2,
+    "posted": 0
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "paid": {
+    "pending": 11,
+    "posted": 0
+   },
+   "free": {
+    "pending": 11,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "paid": {
+    "pending": 6,
+    "posted": 0
+   },
+   "free": {
+    "pending": 11,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "paid": {
+    "pending": 7,
+    "posted": 0
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "paid": {
+    "pending": 6,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "paid": {
+    "pending": 7,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "paid": {
+    "pending": 5,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "paid": {
+    "pending": 3,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "paid": {
+    "pending": 8,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "paid": {
+    "pending": 7,
+    "posted": 0
+   },
+   "free": {
+    "pending": 4,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "paid": {
+    "pending": 6,
+    "posted": 0
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "paid": {
+    "pending": 6,
+    "posted": 1
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "paid": {
+    "pending": 4,
+    "posted": 25
+   },
+   "free": {
+    "pending": 7,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "paid": {
+    "pending": 7,
+    "posted": 31
+   },
+   "free": {
+    "pending": 6,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "paid": {
+    "pending": 5,
+    "posted": 42
+   },
+   "free": {
+    "pending": 7,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "paid": {
+    "pending": 8,
+    "posted": 31
+   },
+   "free": {
+    "pending": 8,
+    "posted": 1
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "paid": {
+    "pending": 9,
+    "posted": 61
+   },
+   "free": {
+    "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "paid": {
+    "pending": 4,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "paid": {
+    "pending": 7,
+    "posted": 21
+   },
+   "free": {
+    "pending": 7,
+    "posted": 2
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "paid": {
+    "pending": 7,
+    "posted": 32
+   },
+   "free": {
+    "pending": 3,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "paid": {
+    "pending": 10,
+    "posted": 0
+   },
+   "free": {
+    "pending": 5,
+    "posted": 4
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "paid": {
+    "pending": 10,
+    "posted": 1
+   },
+   "free": {
+    "pending": 5,
+    "posted": 4
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "paid": {
+    "pending": 9,
+    "posted": 0
+   },
+   "free": {
+    "pending": 3,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "paid": {
+    "pending": 9,
+    "posted": 0
+   },
+   "free": {
+    "pending": 3,
+    "posted": 3
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "paid": {
+    "pending": 8,
+    "posted": 1
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "paid": {
+    "pending": 2,
+    "posted": 1
+   },
+   "free": {
+    "pending": 2,
+    "posted": 1
+   }
+  }
+ ],
+ "rules": {
+  "paid": {
+   "perRun": 3,
+   "runs": 3,
+   "times": "8時・14時・20時頃"
+  },
+  "free": {
+   "perRun": 3,
+   "runs": 3,
+   "times": "7時・13時・19時頃",
+   "autoPublishPerDay": 5
+  }
+ }
+}
