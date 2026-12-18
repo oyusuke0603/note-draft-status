@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-18 12:18",
+ "asof": "2026-12-19 07:08",
  "total": {
   "paid": {
-   "pending": 268,
-   "posted": 1065
+   "pending": 175,
+   "posted": 1000
   },
   "free": {
-   "pending": 529,
+   "pending": 535,
    "posted": 573
   }
  },
@@ -1004,8 +1004,8 @@
   {
    "date": "2026-11-07",
    "paid": {
-    "pending": 4,
-    "posted": 1
+    "pending": 0,
+    "posted": 5
    },
    "free": {
     "pending": 7,
@@ -1015,8 +1015,8 @@
   {
    "date": "2026-11-08",
    "paid": {
-    "pending": 3,
-    "posted": 0
+    "pending": 0,
+    "posted": 3
    },
    "free": {
     "pending": 3,
@@ -1026,8 +1026,8 @@
   {
    "date": "2026-11-09",
    "paid": {
-    "pending": 3,
-    "posted": 1
+    "pending": 0,
+    "posted": 4
    },
    "free": {
     "pending": 8,
@@ -1037,8 +1037,8 @@
   {
    "date": "2026-11-10",
    "paid": {
-    "pending": 4,
-    "posted": 0
+    "pending": 0,
+    "posted": 4
    },
    "free": {
     "pending": 5,
@@ -1048,8 +1048,8 @@
   {
    "date": "2026-11-11",
    "paid": {
-    "pending": 9,
-    "posted": 0
+    "pending": 0,
+    "posted": 9
    },
    "free": {
     "pending": 9,
@@ -1059,8 +1059,8 @@
   {
    "date": "2026-11-12",
    "paid": {
-    "pending": 8,
-    "posted": 0
+    "pending": 0,
+    "posted": 8
    },
    "free": {
     "pending": 6,
@@ -1070,8 +1070,8 @@
   {
    "date": "2026-11-13",
    "paid": {
-    "pending": 9,
-    "posted": 0
+    "pending": 0,
+    "posted": 9
    },
    "free": {
     "pending": 9,
@@ -1081,8 +1081,8 @@
   {
    "date": "2026-11-14",
    "paid": {
-    "pending": 8,
-    "posted": 0
+    "pending": 0,
+    "posted": 8
    },
    "free": {
     "pending": 9,
@@ -1092,8 +1092,8 @@
   {
    "date": "2026-11-15",
    "paid": {
-    "pending": 4,
-    "posted": 0
+    "pending": 0,
+    "posted": 4
    },
    "free": {
     "pending": 11,
@@ -1103,8 +1103,8 @@
   {
    "date": "2026-11-16",
    "paid": {
-    "pending": 4,
-    "posted": 0
+    "pending": 0,
+    "posted": 4
    },
    "free": {
     "pending": 8,
@@ -1114,8 +1114,8 @@
   {
    "date": "2026-11-17",
    "paid": {
-    "pending": 6,
-    "posted": 2
+    "pending": 0,
+    "posted": 8
    },
    "free": {
     "pending": 6,
@@ -1125,8 +1125,8 @@
   {
    "date": "2026-11-18",
    "paid": {
-    "pending": 7,
-    "posted": 0
+    "pending": 0,
+    "posted": 7
    },
    "free": {
     "pending": 9,
@@ -1136,8 +1136,8 @@
   {
    "date": "2026-11-19",
    "paid": {
-    "pending": 2,
-    "posted": 0
+    "pending": 0,
+    "posted": 2
    },
    "free": {
     "pending": 8,
@@ -1147,8 +1147,8 @@
   {
    "date": "2026-11-20",
    "paid": {
-    "pending": 11,
-    "posted": 0
+    "pending": 0,
+    "posted": 11
    },
    "free": {
     "pending": 11,
@@ -1158,8 +1158,8 @@
   {
    "date": "2026-11-21",
    "paid": {
-    "pending": 6,
-    "posted": 0
+    "pending": 0,
+    "posted": 6
    },
    "free": {
     "pending": 11,
@@ -1169,8 +1169,8 @@
   {
    "date": "2026-11-22",
    "paid": {
-    "pending": 7,
-    "posted": 0
+    "pending": 0,
+    "posted": 7
    },
    "free": {
     "pending": 8,
@@ -1180,8 +1180,8 @@
   {
    "date": "2026-11-23",
    "paid": {
-    "pending": 6,
-    "posted": 0
+    "pending": 3,
+    "posted": 3
    },
    "free": {
     "pending": 6,
@@ -1291,7 +1291,7 @@
    "date": "2026-12-03",
    "paid": {
     "pending": 5,
-    "posted": 42
+    "posted": 35
    },
    "free": {
     "pending": 7,
@@ -1450,6 +1450,17 @@
    "free": {
     "pending": 8,
     "posted": 1
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "paid": {
+    "pending": 5,
+    "posted": 0
+   },
+   "free": {
+    "pending": 6,
+    "posted": 0
    }
   }
  ],
