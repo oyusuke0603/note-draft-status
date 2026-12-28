@@ -36,6 +36,9 @@ li{margin:4px 0}
 <div class="sub" id="asof">読み込み中…</div>
 
 <div class="grid" id="cards"></div>
+<h2>本日の公開数</h2>
+<div class="grid" id="today"></div>
+<div class="sub" id="pubdays" style="margin-top:8px"></div>
 
 <h2>毎日の自動生成ルール</h2>
 <div class="card"><ul id="rules"></ul></div>
@@ -55,6 +58,13 @@ fetch('data/status.json?'+Date.now()).then(r=>r.json()).then(d=>{
   document.getElementById('cards').innerHTML=
     card('paid','有料 公開前の残り',t.paid.pending,'公開済み '+t.paid.posted+' 本')+
     card('free','無料 公開前の残り',t.free.pending,'公開済み '+t.free.posted+' 本 / 約'+days(t.free.pending,f.autoPublishPerDay)+'日分（1日'+f.autoPublishPerDay+'本公開）');
+
+  const pub=d.published||{};
+  const key=d.asof.slice(0,10);
+  const td=pub[key]||{free:0,paid:0};
+  document.getElementById('today').innerHTML=
+    card('paid','有料 本日の公開',td.paid,key)+card('free','無料 本日の公開',td.free,key);
+  document.getElementById('pubdays').textContent='直近: '+Object.keys(pub).slice(-7).reverse().map(k=>k.slice(5)+' 無料'+pub[k].free+'/有料'+pub[k].paid).join('、');
   document.getElementById('rules').innerHTML=
     `<li>有料: 1回最大${p.perRun}本 × 1日${p.runs}回（${p.times}）＝ 最大${p.perRun*p.runs}本/日。福祉ネタ優先、足りない回は1〜2本</li>`+
     `<li>無料: 1回最大${f.perRun}本 × 1日${f.runs}回（${f.times}）＝ 最大${f.perRun*f.runs}本/日</li>`+
