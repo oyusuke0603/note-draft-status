@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-25 15:54",
+ "asof": "2026-12-28 16:29",
  "total": {
   "paid": {
-   "pending": 36,
-   "posted": 1350
+   "pending": 1,
+   "posted": 1402
   },
   "free": {
-   "pending": 237,
-   "posted": 931
+   "pending": 126,
+   "posted": 1072
   }
  },
  "days": [
@@ -843,8 +843,8 @@
     "posted": 8
    },
    "free": {
-    "pending": 8,
-    "posted": 1
+    "pending": 1,
+    "posted": 8
    }
   },
   {
@@ -854,8 +854,8 @@
     "posted": 22
    },
    "free": {
-    "pending": 10,
-    "posted": 0
+    "pending": 0,
+    "posted": 10
    }
   },
   {
@@ -865,8 +865,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 9,
-    "posted": 0
+    "pending": 0,
+    "posted": 9
    }
   },
   {
@@ -876,8 +876,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 12,
-    "posted": 0
+    "pending": 0,
+    "posted": 12
    }
   },
   {
@@ -887,8 +887,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 11,
-    "posted": 1
+    "pending": 0,
+    "posted": 12
    }
   },
   {
@@ -898,8 +898,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 6,
-    "posted": 0
+    "pending": 0,
+    "posted": 6
    }
   },
   {
@@ -909,8 +909,8 @@
     "posted": 9
    },
    "free": {
-    "pending": 9,
-    "posted": 1
+    "pending": 0,
+    "posted": 10
    }
   },
   {
@@ -920,8 +920,8 @@
     "posted": 10
    },
    "free": {
-    "pending": 11,
-    "posted": 0
+    "pending": 0,
+    "posted": 11
    }
   },
   {
@@ -931,8 +931,8 @@
     "posted": 9
    },
    "free": {
-    "pending": 9,
-    "posted": 0
+    "pending": 0,
+    "posted": 9
    }
   },
   {
@@ -942,8 +942,8 @@
     "posted": 6
    },
    "free": {
-    "pending": 6,
-    "posted": 2
+    "pending": 0,
+    "posted": 8
    }
   },
   {
@@ -953,8 +953,8 @@
     "posted": 9
    },
    "free": {
-    "pending": 3,
-    "posted": 4
+    "pending": 0,
+    "posted": 7
    }
   },
   {
@@ -964,8 +964,8 @@
     "posted": 7
    },
    "free": {
-    "pending": 10,
-    "posted": 3
+    "pending": 0,
+    "posted": 13
    }
   },
   {
@@ -975,8 +975,8 @@
     "posted": 8
    },
    "free": {
-    "pending": 5,
-    "posted": 2
+    "pending": 0,
+    "posted": 7
    }
   },
   {
@@ -986,8 +986,8 @@
     "posted": 9
    },
    "free": {
-    "pending": 3,
-    "posted": 6
+    "pending": 0,
+    "posted": 9
    }
   },
   {
@@ -1328,7 +1328,7 @@
    },
    "free": {
     "pending": 0,
-    "posted": 6
+    "posted": 9
    }
   },
   {
@@ -1477,8 +1477,8 @@
   {
    "date": "2026-12-20",
    "paid": {
-    "pending": 1,
-    "posted": 5
+    "pending": 0,
+    "posted": 6
    },
    "free": {
     "pending": 0,
@@ -1488,8 +1488,8 @@
   {
    "date": "2026-12-21",
    "paid": {
-    "pending": 12,
-    "posted": 0
+    "pending": 0,
+    "posted": 12
    },
    "free": {
     "pending": 0,
@@ -1499,8 +1499,8 @@
   {
    "date": "2026-12-22",
    "paid": {
-    "pending": 8,
-    "posted": 0
+    "pending": 0,
+    "posted": 8
    },
    "free": {
     "pending": 0,
@@ -1510,8 +1510,8 @@
   {
    "date": "2026-12-23",
    "paid": {
-    "pending": 5,
-    "posted": 0
+    "pending": 0,
+    "posted": 5
    },
    "free": {
     "pending": 0,
@@ -1521,8 +1521,8 @@
   {
    "date": "2026-12-24",
    "paid": {
-    "pending": 3,
-    "posted": 0
+    "pending": 0,
+    "posted": 3
    },
    "free": {
     "pending": 0,
@@ -1532,8 +1532,41 @@
   {
    "date": "2026-12-25",
    "paid": {
-    "pending": 6,
-    "posted": 0
+    "pending": 0,
+    "posted": 8
+   },
+   "free": {
+    "pending": 0,
+    "posted": 12
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "paid": {
+    "pending": 0,
+    "posted": 3
+   },
+   "free": {
+    "pending": 0,
+    "posted": 6
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "paid": {
+    "pending": 0,
+    "posted": 10
+   },
+   "free": {
+    "pending": 0,
+    "posted": 9
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "paid": {
+    "pending": 0,
+    "posted": 2
    },
    "free": {
     "pending": 0,
@@ -1552,6 +1585,16 @@
    "runs": 3,
    "times": "7時・13時・19時頃",
    "autoPublishPerDay": 5
+  }
+ },
+ "published": {
+  "2026-12-27": {
+   "free": 87,
+   "paid": 6
+  },
+  "2026-12-28": {
+   "free": 22,
+   "paid": 9
   }
  }
 }
