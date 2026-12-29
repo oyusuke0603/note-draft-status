@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-29 11:29",
+ "asof": "2026-12-29 20:12",
  "total": {
   "paid": {
-   "pending": 1,
+   "pending": 2,
    "posted": 1408
   },
   "free": {
-   "pending": 45,
-   "posted": 1159
+   "pending": 13,
+   "posted": 1197
   }
  },
  "days": [
@@ -689,8 +689,8 @@
     "posted": 13
    },
    "free": {
-    "pending": 9,
-    "posted": 0
+    "pending": 4,
+    "posted": 5
    }
   },
   {
@@ -700,8 +700,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 9,
-    "posted": 0
+    "pending": 0,
+    "posted": 9
    }
   },
   {
@@ -711,8 +711,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 10,
-    "posted": 0
+    "pending": 0,
+    "posted": 10
    }
   },
   {
@@ -722,8 +722,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 9,
-    "posted": 0
+    "pending": 0,
+    "posted": 9
    }
   },
   {
@@ -733,8 +733,8 @@
     "posted": 12
    },
    "free": {
-    "pending": 2,
-    "posted": 8
+    "pending": 0,
+    "posted": 10
    }
   },
   {
@@ -1572,6 +1572,17 @@
     "pending": 0,
     "posted": 9
    }
+  },
+  {
+   "date": "2026-12-29",
+   "paid": {
+    "pending": 1,
+    "posted": 0
+   },
+   "free": {
+    "pending": 3,
+    "posted": 3
+   }
   }
  ],
  "rules": {
@@ -1597,7 +1608,7 @@
    "paid": 9
   },
   "2026-12-29": {
-   "free": 59,
+   "free": 94,
    "paid": 6
   }
  }
