@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-30 09:46",
+ "asof": "2026-12-30 16:59",
  "total": {
   "paid": {
-   "pending": 5,
+   "pending": 8,
    "posted": 1408
   },
   "free": {
-   "pending": 16,
+   "pending": 19,
    "posted": 1197
   }
  },
@@ -1582,6 +1582,17 @@
    "free": {
     "pending": 6,
     "posted": 3
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "paid": {
+    "pending": 3,
+    "posted": 0
+   },
+   "free": {
+    "pending": 3,
+    "posted": 0
    }
   }
  ],
