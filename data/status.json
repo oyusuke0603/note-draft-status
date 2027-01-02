@@ -1,12 +1,12 @@
 {
- "asof": "2027-01-02 08:47",
+ "asof": "2027-01-02 15:35",
  "total": {
   "paid": {
-   "pending": 20,
+   "pending": 23,
    "posted": 1418
   },
   "free": {
-   "pending": 41,
+   "pending": 44,
    "posted": 1199
   }
  },
@@ -1371,7 +1371,7 @@
     "posted": 11
    },
    "free": {
-    "pending": 0,
+    "pending": 3,
     "posted": 9
    }
   },
@@ -1614,6 +1614,17 @@
    },
    "free": {
     "pending": 9,
+    "posted": 0
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "paid": {
+    "pending": 3,
+    "posted": 0
+   },
+   "free": {
+    "pending": 0,
     "posted": 0
    }
   }
